@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antonio Junior Moraes - Portfólio</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header id="header">
+    <div class="container header-container">
+      <h1 class="logo">Antonio Junior Moraes(5036304)</h1>
+      <nav class="menu-nav">
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#portfolio">Portfólio</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+      <button id="temaBtn" class="theme-btn">🌙</button>
+    </div>
+  </header>
+
+  <!-- ===== SEÇÃO HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content container">
+      <h2>Bem-vindo ao meu portfólio</h2>
+      <p>Sou estudante de Engenharia de Software, apaixonado por tecnologia, desenvolvimento e inovação. Aqui compartilho meus projetos e minha trajetória no mundo da programação.</p>
+      <a href="#contato" class="btn-hero">Entre em contato</a>
+    </div>
+  </section>
+  
+  <!-- ===== DIVISÃO ENTRE SEÇÕES ===== -->
+  <div class="divisao-diagonal"></div>
+
+
+  <!-- ===== DIVISÃO ENTRE SEÇÕES ===== -->
+  <div class="divisao"></div>
+
+  <!-- ===== SEÇÃO SOBRE ===== -->
+  <section id="sobre" class="sobre">
+    <div class="sobre-foto">
+      <img src="imagens/antonio.jpeg" alt="Foto de Antonio Junior Moraes">
+    </div>
+
+    
+  <div class="sobre-topo">
+    <h2>Sobre Mim</h2>
+    <p>
+      Sou <strong>Antonio Junior Moraes</strong>, estudante de <strong>Engenharia de Software</strong> no 
+      <strong>Centro Universitário Internacional Uninter.</strong>  
+      Tenho grande interesse por tecnologia, desenvolvimento web e inovação.  
+      Busco constantemente aprimorar meus conhecimentos nas áreas de 
+      <em>programação, arquitetura de software e boas práticas de desenvolvimento</em>.  
+      Acredito que a Engenharia de Software é uma ferramenta poderosa para transformar ideias em soluções eficientes e criativas, unindo lógica, design e usabilidade.  
+      Meu objetivo é me tornar um profissional capaz de projetar e implementar sistemas robustos e intuitivos, contribuindo para o avanço tecnológico e o impacto positivo na sociedade.
+    </p>
+  </div>
+
+
+    <div class="cards-container">
+      <div class="card">
+        <div class="icone">💻</div>
+        <h3>Desenvolvimento Web</h3>
+        <p>Criação de interfaces modernas, responsivas e intuitivas utilizando HTML, CSS e JavaScript puro.</p>
+      </div>
+
+      <div class="card">
+        <div class="icone">⚙️</div>
+        <h3>Engenharia de Software</h3>
+        <p>Aplicação de princípios de engenharia para construir sistemas escaláveis e de alta qualidade.</p>
+      </div>
+
+      <div class="card">
+        <div class="icone">🎯</div>
+        <h3>Aprendizado Contínuo</h3>
+        <p>Gosto de explorar novas linguagens e ferramentas, sempre em busca de evolução profissional.</p>
+      </div>
+    </div>
+
+    <div class="botoes">
+      <a href="#portfolio" class="btn primario">Ver Portfólio</a>
+      <a href="#contato" class="btn secundario">Fale Comigo</a>
+    </div>
+  </section>
+
+  <!-- ===== SEÇÃO PORTFÓLIO ===== -->
+ <section id="portfolio" class="portfolio container">
+  <h2>Portfólio</h2>
+  <div class="projetos-grid">
+    
+    <div class="projeto-card">
+      <h3>Projeto 1 – Página de Login</h3>
+      <p>Interface moderna e responsiva desenvolvida com HTML e CSS.</p>
+      <button a href="#" class="btn-card">Ver projeto</a>
+    </div>
+
+    <div class="projeto-card">
+      <h3>Projeto 2 – Calculadora em JavaScript</h3>
+      <p>Aplicação prática para exercitar lógica de programação e aplicar conhecimentos adquiridos até aqui sobre JavaScript, CSS e HTML.</p>
+      <button class="btn-card" id="abrirCalculadora">Ver projeto</button>
+    </div>
+
+  </div>
+   <div id="calculadora-container" class="calculadora-container">
+    <div class="calculadora">
+      <div class="calc-topo">
+        <h3>Calculadora</h3>
+        <button id="fecharCalculadora" class="fechar-btn">✖</button>
+      </div>
+      <input type="text" id="display" class="display" readonly>
+
+      <div class="teclas">
+        <button class="btn-calc">7</button>
+        <button class="btn-calc">8</button>
+        <button class="btn-calc">9</button>
+        <button class="btn-calc operador">/</button>
+
+        <button class="btn-calc">4</button>
+        <button class="btn-calc">5</button>
+        <button class="btn-calc">6</button>
+        <button class="btn-calc operador">*</button>
+
+        <button class="btn-calc">1</button>
+        <button class="btn-calc">2</button>
+        <button class="btn-calc">3</button>
+        <button class="btn-calc operador">-</button>
+
+        <button class="btn-calc">0</button>
+        <button class="btn-calc">.</button>
+        <button class="btn-calc igual">=</button>
+        <button class="btn-calc operador">+</button>
+
+        <button class="btn-calc limpar" colspan="4">C</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== SEÇÃO CONTATO ===== -->
+  <section id="contato" class="contato container">
+    <h2>Contato</h2>
+    <form id="formContato">
+      <div class="form-group">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" placeholder="Seu nome">
+      </div>
+      <div class="form-group">
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" placeholder="Seu e-mail">
+      </div>
+      <div class="form-group">
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" placeholder="Sua mensagem"></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Antonio Junior Moraes | Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
